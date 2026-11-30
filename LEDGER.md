@@ -48,3 +48,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 40 | 2026-11-27 | Kamal Khatwani (via Claude) | Work (99%) on #30: Show Claude conversations as a radial map, one dot per message | 1,782 | provisional | https://github.com/kamal0808/unwall-chat/pull/13 |
 | 41 | 2026-11-28 | Kamal Khatwani | Idea (1%) for #26: Unwall: read a thread before answering its question card | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/26 |
 | 42 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #26: Unwall: read a thread before answering its question card | 792 | provisional | https://github.com/kamal0808/unwall-chat/pull/11 |
+| 43 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #34: A message typed in the wrong Claude chat goes to the right one | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/34 |
+| 44 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on #34: A message typed in the wrong Claude chat goes to the right one | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/34 |
