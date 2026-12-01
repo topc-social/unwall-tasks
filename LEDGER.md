@@ -60,3 +60,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 52 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on #33: A new chat that belongs in an open one sends you there | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/33 |
 | 53 | 2026-12-01 | Kamal Khatwani | Idea (1%) for #36: A chat with a ticking clock pulls you over at once | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/36 |
 | 54 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on #36: A chat with a ticking clock pulls you over at once | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/36 |
+| 55 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #38: The next-chat jump never lands you in a chat that is still working | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/38 |
+| 56 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #38: The next-chat jump never lands you in a chat that is still working | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/38 |
