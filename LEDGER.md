@@ -68,3 +68,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 60 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #39: Anyone on a Mac can install the next-chat hook with one command | 792 | provisional | https://github.com/kamal0808/unwall-chat/pull/14 |
 | 61 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #40: The next-chat jump stops bouncing between two chats | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/40 |
 | 62 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #40: The next-chat jump stops bouncing between two chats | 792 | provisional | https://github.com/kamal0808/unwall-chat/pull/15 |
+| 63 | 2026-12-06 | Kamal Khatwani | Idea (1%) for #24: Left sidebar of Kamal's priorities, mocked on fake data | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/24 |
+| 64 | 2026-12-06 | Kamal Khatwani (via Claude) | Work (99%) on #24: Left sidebar of Kamal's priorities, mocked on fake data | 792 | provisional | https://github.com/kamal0808/unwall-chat/pull/10 |
