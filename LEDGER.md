@@ -108,3 +108,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 100 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #54: Unwall desktop app that opens real web pages on the canvas | 5,940 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
 | 101 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #60: Unwall keeps working when Cloudflare is slow: a backup box on the Mac mini | 18 | provisional | https://github.com/topc-social/unwall-tasks/issues/60 |
 | 102 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #60: Unwall keeps working when Cloudflare is slow: a backup box on the Mac mini | 1,782 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
+| 103 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #48: Canvas popups show the whole conversation, not just the last reply | 12 | provisional | https://github.com/topc-social/unwall-tasks/issues/48 |
+| 104 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #48: Canvas popups show the whole conversation, not just the last reply | 1,188 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
