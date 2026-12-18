@@ -98,3 +98,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 90 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #55: Talking to the mascot is talking to Claude, with its permissions | 5,940 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
 | 91 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #59: Relay: one place for both Claude accounts (apricot route, spill over at the weekly limit) | 12 | provisional | https://github.com/topc-social/unwall-tasks/issues/59 |
 | 92 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #59: Relay: one place for both Claude accounts (apricot route, spill over at the weekly limit) | 1,188 | provisional | https://github.com/kamal0808/unwall-chat/pull/18 |
+| 93 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #50: The mascot calls you: a live voice conversation about all your chats | 40 | provisional | https://github.com/topc-social/unwall-tasks/issues/50 |
+| 94 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #50: The mascot calls you: a live voice conversation about all your chats | 3,960 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
