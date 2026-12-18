@@ -70,3 +70,11 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 62 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #40: The next-chat jump stops bouncing between two chats | 792 | provisional | https://github.com/kamal0808/unwall-chat/pull/15 |
 | 63 | 2026-12-06 | Kamal Khatwani | Idea (1%) for #24: Left sidebar of Kamal's priorities, mocked on fake data | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/24 |
 | 64 | 2026-12-06 | Kamal Khatwani (via Claude) | Work (99%) on #24: Left sidebar of Kamal's priorities, mocked on fake data | 792 | provisional | https://github.com/kamal0808/unwall-chat/pull/10 |
+| 65 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #69: Claude Jumper stops breaking, listens to what you say, opens waiting helpers first | 27 | provisional | https://github.com/topc-social/unwall-tasks/issues/69 |
+| 66 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #69: Claude Jumper stops breaking, listens to what you say, opens waiting helpers first | 2,673 | provisional | https://github.com/topc-social/unwall-tasks/issues/69 |
+| 67 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #70: Send a thought to any Claude chat, and get told when a chat can be closed | 27 | provisional | https://github.com/topc-social/unwall-tasks/issues/70 |
+| 68 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #70: Send a thought to any Claude chat, and get told when a chat can be closed | 2,673 | provisional | https://github.com/topc-social/unwall-tasks/issues/70 |
+| 69 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #71: Claude Jumper gives every project a turn, important ones more often | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/71 |
+| 70 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #71: Claude Jumper gives every project a turn, important ones more often | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/71 |
+| 71 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #72: Claude Jumper knows each Claude app's 5-hour and weekly limits | 12 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
+| 72 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #72: Claude Jumper knows each Claude app's 5-hour and weekly limits | 1,188 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
