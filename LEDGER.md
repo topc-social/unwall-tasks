@@ -106,3 +106,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 98 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #47: Unwall talks back in short lines, tables, buttons and pictures | 3,960 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
 | 99 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #54: Unwall desktop app that opens real web pages on the canvas | 60 | provisional | https://github.com/topc-social/unwall-tasks/issues/54 |
 | 100 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #54: Unwall desktop app that opens real web pages on the canvas | 5,940 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
+| 101 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #60: Unwall keeps working when Cloudflare is slow: a backup box on the Mac mini | 18 | provisional | https://github.com/topc-social/unwall-tasks/issues/60 |
+| 102 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #60: Unwall keeps working when Cloudflare is slow: a backup box on the Mac mini | 1,782 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
