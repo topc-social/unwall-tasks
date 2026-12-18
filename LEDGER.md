@@ -94,3 +94,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 86 | 2026-12-18 | Kamal Khatwani (via Claude) | Correction: cancels row 70, a duplicate of the bot's row for the same task | -792 | provisional | https://github.com/topc-social/unwall-tasks/issues/71 |
 | 87 | 2026-12-18 | Kamal Khatwani | Correction: cancels row 71, a duplicate of the bot's row for the same task | -12 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
 | 88 | 2026-12-18 | Kamal Khatwani (via Claude) | Correction: cancels row 72, a duplicate of the bot's row for the same task | -1,188 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
+| 89 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #55: Talking to the mascot is talking to Claude, with its permissions | 60 | provisional | https://github.com/topc-social/unwall-tasks/issues/55 |
+| 90 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #55: Talking to the mascot is talking to Claude, with its permissions | 5,940 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
