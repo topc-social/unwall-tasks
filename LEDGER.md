@@ -112,3 +112,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 104 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #48: Canvas popups show the whole conversation, not just the last reply | 1,188 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
 | 105 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #65: Unwall's calls: interrupt it any time, and Claude works while you talk | 27 | provisional | https://github.com/topc-social/unwall-tasks/issues/65 |
 | 106 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #65: Unwall's calls: interrupt it any time, and Claude works while you talk | 2,673 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
+| 107 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #52: Unwall Phase 1: a computer you talk to, with the screen showing along | 135 | provisional | https://github.com/topc-social/unwall-tasks/issues/52 |
+| 108 | 2026-12-19 | Kamal Khatwani (via Claude) | Work (99%) on #52: Unwall Phase 1: a computer you talk to, with the screen showing along | 13,365 | provisional | https://github.com/kamal0808/unwall-chat/pull/16 |
