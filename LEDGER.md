@@ -80,3 +80,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 72 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #72: Claude Jumper knows each Claude app's 5-hour and weekly limits | 1,188 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
 | 73 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #69: Claude Jumper stops breaking, listens to what you say, opens waiting helpers first | 27 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
 | 74 | 2026-12-18 | Kamal Khatwani | Work (99%) on #69: Claude Jumper stops breaking, listens to what you say, opens waiting helpers first | 2,673 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
+| 75 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #70: Send a thought to any Claude chat, and get told when a chat can be closed | 27 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
+| 76 | 2026-12-18 | Kamal Khatwani | Work (99%) on #70: Send a thought to any Claude chat, and get told when a chat can be closed | 2,673 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
