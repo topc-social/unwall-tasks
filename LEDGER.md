@@ -86,3 +86,11 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 78 | 2026-12-18 | Kamal Khatwani | Work (99%) on #71: Claude Jumper gives every project a turn, important ones more often | 792 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
 | 79 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #72: Claude Jumper knows each Claude app's 5-hour and weekly limits | 12 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
 | 80 | 2026-12-18 | Kamal Khatwani | Work (99%) on #72: Claude Jumper knows each Claude app's 5-hour and weekly limits | 1,188 | provisional | https://github.com/topc-social/unwall-tasks/pull/73 |
+| 81 | 2026-12-18 | Kamal Khatwani | Correction: cancels row 65, a duplicate of the bot's row for the same task | -27 | provisional | https://github.com/topc-social/unwall-tasks/issues/69 |
+| 82 | 2026-12-18 | Kamal Khatwani (via Claude) | Correction: cancels row 66, a duplicate of the bot's row for the same task | -2,673 | provisional | https://github.com/topc-social/unwall-tasks/issues/69 |
+| 83 | 2026-12-18 | Kamal Khatwani | Correction: cancels row 67, a duplicate of the bot's row for the same task | -27 | provisional | https://github.com/topc-social/unwall-tasks/issues/70 |
+| 84 | 2026-12-18 | Kamal Khatwani (via Claude) | Correction: cancels row 68, a duplicate of the bot's row for the same task | -2,673 | provisional | https://github.com/topc-social/unwall-tasks/issues/70 |
+| 85 | 2026-12-18 | Kamal Khatwani | Correction: cancels row 69, a duplicate of the bot's row for the same task | -8 | provisional | https://github.com/topc-social/unwall-tasks/issues/71 |
+| 86 | 2026-12-18 | Kamal Khatwani (via Claude) | Correction: cancels row 70, a duplicate of the bot's row for the same task | -792 | provisional | https://github.com/topc-social/unwall-tasks/issues/71 |
+| 87 | 2026-12-18 | Kamal Khatwani | Correction: cancels row 71, a duplicate of the bot's row for the same task | -12 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
+| 88 | 2026-12-18 | Kamal Khatwani (via Claude) | Correction: cancels row 72, a duplicate of the bot's row for the same task | -1,188 | provisional | https://github.com/topc-social/unwall-tasks/issues/72 |
