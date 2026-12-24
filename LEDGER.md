@@ -136,3 +136,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 128 | 2026-12-24 | Kamal Khatwani (via Claude) | Work (99%) on #79: Claude Jumper opens a Claude project, not one chat, on its turn | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/79 |
 | 129 | 2026-12-24 | Kamal Khatwani | Idea (1%) for #81: Claude Jumper brings you back to a chat before its deadline | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/81 |
 | 130 | 2026-12-24 | Kamal Khatwani (via Claude) | Work (99%) on #81: Claude Jumper brings you back to a chat before its deadline | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/81 |
+| 131 | 2026-12-24 | Kamal Khatwani | Idea (1%) for #82: Chats tell Claude Jumper what is going on, and it ranks them | 8 | provisional | https://github.com/topc-social/unwall-tasks/issues/82 |
+| 132 | 2026-12-24 | Kamal Khatwani (via Claude) | Work (99%) on #82: Chats tell Claude Jumper what is going on, and it ranks them | 792 | provisional | https://github.com/topc-social/unwall-tasks/issues/82 |
